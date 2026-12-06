@@ -1,1 +1,2 @@
 # advocate-case-magament
+Advocate Case Management System is a Python-based application developed using Streamlit and SQLite to help advocates manage their clients and legal cases efficiently. It allows advocates to maintain client records, case details, hearing dates, next dates given by judges, court proceedings, important tasks, fees and case status. It also provides a dashboard and reports to simplify daily office work, save time and improve case management.
